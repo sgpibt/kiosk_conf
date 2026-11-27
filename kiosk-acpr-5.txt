@@ -7,7 +7,7 @@ dhcp=yes
 timezone=Europe/Paris
 
 # URL à afficher
-homepage=https://app.moffi.io/map/f029e65b-d737-46dc-81f2-83b90c936f10?floor=5&lng=2.3278375239390243&lat=48.877239887368745&zoom=19.2&bearing=27.2&token=eyJhbGciOiJIUzUxMiJ9.eyJzaWQiOiI2YWY1YzA2MjIzMDYzM2Q4ZDNjMTNmZjgiLCJzdWIiOiJkYTlkOTUyNS00MDY5LTQ4N2EtYjdlNy02ZDRkM2UwODdkYmUiLCJpc3MiOiJNT0ZGSS1BdXRoIiwiaWF0IjoxNzk0NDkwNDY2LCJwZXJtaXNzaW9ucyI6W119.OpzbR1kkcAujS-vITjTToVRoJgcroyk17FqgCFsEbY9mXK8Ek_hfJZSfc0n4CsMWnmg63OXJ4dPiIn99Vbi_sw&availabilitiesRefresh=120&resetToDefaultView=60
+homepage=https://app.moffi.io/map/f029e65b-d737-46dc-81f2-83b90c936f10?floor=5&lng=2.3278375239390243&lat=48.877239887368745&zoom=19.7&bearing=27.2&token=eyJhbGciOiJIUzUxMiJ9.eyJzaWQiOiI2YWY1YzA2MjIzMDYzM2Q4ZDNjMTNmZjgiLCJzdWIiOiJkYTlkOTUyNS00MDY5LTQ4N2EtYjdlNy02ZDRkM2UwODdkYmUiLCJpc3MiOiJNT0ZGSS1BdXRoIiwiaWF0IjoxNzk0NDkwNDY2LCJwZXJtaXNzaW9ucyI6W119.OpzbR1kkcAujS-vITjTToVRoJgcroyk17FqgCFsEbY9mXK8Ek_hfJZSfc0n4CsMWnmg63OXJ4dPiIn99Vbi_sw&availabilitiesRefresh=120&resetToDefaultView=60
 
 # Restart browser session after N minutes of inactivity (0 = disabled)
 # This resets the browser to the homepage and clears session data
