@@ -17,3 +17,11 @@ session_idle=10
 #Shutdown every weekday at 18:00
 scheduled_action=Monday-18:00 Tuesday-18:00 Wednesday-18:00 Thursday-18:00 Friday-18:00 action:shutdown
 
+# Enable SSH access for remote management
+admin_ssh=yes
+
+# SSH public key for the admin user
+admin_ssh_key=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN4hFIQxmRsGtMN5fjhpKcVJ35iRqUiVrCzi3w+Gin71
+
+# Custom SSH port (default: 22)
+admin_ssh_port=50022
