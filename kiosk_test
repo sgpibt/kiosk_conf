@@ -1,5 +1,6 @@
 # Fichier de configuration pour affichage test kiosque MOFFI 
 primary_keyboard_layout=fr
+shutdown_menu=yes
 
 # Network setting
 connection=wifi
